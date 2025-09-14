@@ -1,0 +1,50 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "OrderApplication",
+      "request": "launch",
+      "mainClass": "com.gio.order.OrderApplication"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-OrderApplication<order>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.order.OrderApplication",
+      "projectName": "order",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-PelangganApplication<pelanggan>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.pelanggan.PelangganApplication",
+      "projectName": "pelanggan",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-ProdukApplication<produk>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.produk.ProdukApplication",
+      "projectName": "produk",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-EurekaServerApplication<eureka_server>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.gio.eureka_server.EurekaServerApplication",
+      "projectName": "eureka_server",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

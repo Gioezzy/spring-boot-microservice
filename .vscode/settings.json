@@ -1,0 +1,5 @@
+{
+  "java.compile.nullAnalysis.mode": "disabled",
+  "java.project.sourcePaths": ["eureka_server/src/main/java"],
+  "java.configuration.updateBuildConfiguration": "automatic"
+}
